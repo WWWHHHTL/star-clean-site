@@ -902,11 +902,11 @@ body.is-done #calc .section-head{display:none}
           </ul>
           <div class="c-actions">
             <a class="btn btn-mint" href="https://wa.me/79969961577" target="_blank" rel="noopener">WhatsApp</a>
-            <a class="btn btn-ghost" id="maxBtn" href="https://max.ru/" target="_blank" rel="noopener" title="Скопировать номер и открыть MAX">MAX</a>
+            <a class="btn btn-ghost" href="https://max.ru/u/f9LHodD0cOJNOzBE1RhnUiogL9i8wt0Bq9_PSV9jyVHBHH4SMUqVYHqi67w" target="_blank" rel="noopener">MAX</a>
             <a class="btn btn-ghost" href="https://t.me/StarCleanSPB_bot" target="_blank" rel="noopener">Telegram</a>
             <a class="btn btn-ghost" href="tel:+79969961577">Позвонить</a>
           </div>
-          <p class="micro" style="margin-top:14px">В WhatsApp можно написать сразу. В MAX нет ссылки по номеру: кнопка MAX скопирует номер и откроет приложение — вставьте номер <b>+7 (996) 996-15-77</b> в поиск.</p>
+          <p class="micro" style="margin-top:14px">В WhatsApp можно написать сразу, в MAX — открыть наш профиль и нажать «Написать».</p>
         </div>
 
         <div class="zone-card" aria-label="Схема зоны выезда">
@@ -1691,14 +1691,6 @@ body.is-done #calc .section-head{display:none}
   window.addEventListener("scroll", function () {
     header.classList.toggle("scrolled", window.scrollY > 8);
   }, { passive: true });
-
-  // ---- MAX: копируем номер, затем открывается MAX
-  var maxBtn = $("#maxBtn");
-  if (maxBtn) {
-    maxBtn.addEventListener("click", function () {
-      copyText("+7 996 996-15-77", "Номер скопирован — вставьте его в поиск MAX");
-    });
-  }
 
   // ---- init
   renderDates();
