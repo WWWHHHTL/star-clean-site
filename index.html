@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#12211F">
-<meta name="description" content="Star Clean — уборка квартир, офисов и коттеджей в Санкт-Петербурге, Москве и Московской области. Поддерживающая и генеральная уборка, после ремонта, мытьё окон, химчистка дивана. Цена сразу, заявка за минуту, Telegram, WhatsApp и MAX.">
-<title>Star Clean — уборка квартир и офисов в Санкт-Петербурге и Москве</title>
+<meta name="theme-color" content="#0A2A25">
+<meta name="description" content="Star Clean — новогодняя уборка квартир, офисов и коттеджей в Санкт-Петербурге, Москве и Московской области. Скидка 10% на первый заказ, поддерживающая и генеральная уборка, после ремонта, мытьё окон, химчистка дивана. Цена сразу, заявка за минуту, Telegram, WhatsApp и MAX.">
+<title>Star Clean — новогодняя уборка квартир и офисов в Санкт-Петербурге и Москве</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='28' fill='%23DFF6F1'/%3E%3Cpath fill='%232ED3B7' d='M48 18c2.4 15.2 6.8 19.6 22 22-15.2 2.4-19.6 6.8-22 22-2.4-15.2-6.8-19.6-22-22 15.2-2.4 19.6-6.8 22-22z'/%3E%3Cpath fill='%2312211F' d='M70 58c1 6 2.8 7.8 8.8 8.8-6 1-7.8 2.8-8.8 8.8-1-6-2.8-7.8-8.8-8.8 6-1 7.8-2.8 8.8-8.8z'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -22,6 +22,11 @@
   --danger:#B42318;
   --danger-soft:#FDECEA;
   --ok:#0A7A5C;
+  --gold:#D8B25E;
+  --gold-soft:#FBF1D8;
+  --gold-ink:#7A5A12;
+  --pine:#0A2A25;
+  --pine-2:#0E3A31;
   --radius-lg:24px;
   --radius:18px;
   --radius-sm:12px;
@@ -57,7 +62,7 @@ a{color:inherit}
 .eyebrow{
   display:inline-flex;align-items:center;gap:7px;
   font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
-  color:var(--mint-ink);background:var(--mint-soft);
+  color:var(--gold-ink);background:var(--gold-soft);
   padding:6px 12px;border-radius:999px;margin-bottom:18px;
 }
 .eyebrow svg{width:15px;height:15px}
@@ -90,7 +95,7 @@ h2{font-size:clamp(30px,4vw,42px);font-weight:800}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* ---------- шапка ---------- */
-.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:3px solid var(--gold);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 .header.scrolled{border-bottom-color:var(--line);box-shadow:0 10px 30px -28px rgba(18,33,31,.4)}
 .header-in{display:flex;align-items:center;gap:20px;height:70px}
 .logo{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
@@ -108,23 +113,45 @@ h2{font-size:clamp(30px,4vw,42px);font-weight:800}
 .skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:0 0 12px 0}
 .skip:focus{left:0}
 
-/* ---------- герой ---------- */
-.hero{position:relative;padding:76px 0 84px;overflow:hidden;background:
-  radial-gradient(60% 70% at 85% 10%, rgba(46,211,183,.16), transparent 60%),
-  radial-gradient(45% 55% at 5% 95%, rgba(223,246,241,.85), transparent 60%)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .9fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(40px,5.6vw,66px);font-weight:800;letter-spacing:-.035em;line-height:1.02}
-.hero h1 .hl{margin-top:4px;display:inline-block;color:var(--mint-ink)}
-.hero h1 .hl em{font-style:normal;background:linear-gradient(180deg, transparent 54%, var(--mint-soft) 54%);padding:2px 10px 6px;margin-left:2px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.hero-lead{font-size:19px;color:var(--muted);max-width:52ch;margin:22px 0 30px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
-.hero-perks{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,auto);gap:14px 24px;justify-content:start}
-.hero-perks li{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:700}
-.hero-perks svg{width:20px;height:20px;color:var(--mint-ink)}
+/* ---------- герой: новогодняя версия ---------- */
+.hero{position:relative;padding:76px 0 84px;overflow:hidden;color:#EAF6F3;background:
+  radial-gradient(55% 65% at 85% 8%, rgba(216,178,94,.20), transparent 62%),
+  radial-gradient(45% 55% at 5% 95%, rgba(46,211,183,.16), transparent 60%),
+  linear-gradient(155deg,var(--pine) 0%,var(--pine-2) 55%,var(--pine) 100%);
+  border-bottom:1px solid rgba(216,178,94,.35)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,66px);font-weight:800;letter-spacing:-.035em;line-height:1.02;color:#F7FCFA}
+.hero h1 .hl{margin-top:4px;display:inline-block;color:#8FEBD9}
+.hero h1 .hl em{font-style:normal;color:#F6E3B4;background:linear-gradient(180deg, transparent 80%, var(--gold) 80%);padding:0 6px 8px;margin-left:2px;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero-lead{font-size:19px;color:#C9DAD6;max-width:52ch;margin:22px 0 0}
+.hero .eyebrow{background:rgba(255,255,255,.07);color:#EAF6F3;border:1px solid rgba(216,178,94,.35)}
+.hero .eyebrow svg{color:var(--gold)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.hero-actions .btn-ghost{background:transparent;border-color:rgba(255,255,255,.3);color:#F7FCFA}
+.hero-actions .btn-ghost:hover{border-color:var(--gold);color:#F6E3B4}
+.hero-perks{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,auto);gap:14px 24px;justify-content:start}
+.hero-perks li{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:700;color:#EAF6F3}
+.hero-perks svg{width:20px;height:20px;color:#8FEBD9}
+.hero-geo{display:inline-flex;align-items:center;gap:7px;margin:18px 0 0;font-size:13px;font-weight:700;color:#A9C5BF}
+.hero-geo svg{width:16px;height:16px;color:var(--gold)}
+
+/* снег в герое */
+.snow{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-14px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{0%{transform:translate3d(0,-10px,0)}100%{transform:translate3d(26px,110vh,0)}}
+
+/* новогоднее предложение */
+.ny-promo{display:flex;align-items:center;gap:14px;margin:22px 0 0;padding:13px 16px;border:1px solid rgba(216,178,94,.45);border-radius:16px;background:linear-gradient(135deg,rgba(216,178,94,.16),rgba(255,255,255,.03));max-width:560px}
+.ny-promo .np-badge{flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#F4D98F,#D8B25E);color:#2A2008;font-weight:800;font-size:15px;display:grid;place-items:center;box-shadow:0 10px 22px -12px rgba(216,178,94,.9)}
+.ny-promo b{display:block;font-size:15.5px;color:#F7FCFA}
+.ny-promo small{display:block;font-size:12.5px;color:#C9DAD6;margin-top:2px}
+.ny-promo .np-count{margin-left:auto;text-align:right;font-size:12px;font-weight:700;color:#F6E3B4;white-space:nowrap}
+.btn-gold{background:linear-gradient(135deg,#F4D98F,#D8B25E);color:#2A2008;box-shadow:0 10px 24px -12px rgba(216,178,94,.8)}
+.btn-gold:hover{filter:brightness(1.04)}
 
 .receipt-wrap{position:relative;padding:14px 6px 30px}
 .receipt{
-  background:#fff;border:1px solid var(--line);border-radius:24px 24px 10px 10px;
+  background:#fff;color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:24px 24px 10px 10px;
   padding:22px 22px 18px;box-shadow:var(--shadow);max-width:400px;margin-left:auto;position:relative;
 }
 .receipt-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:14px;border-bottom:2px dashed var(--line)}
@@ -140,10 +167,10 @@ h2{font-size:clamp(30px,4vw,42px);font-weight:800}
 .receipt .r-note{margin-top:12px;font-size:12.5px;color:var(--muted);line-height:1.45}
 .stamp{
   position:absolute;top:-16px;right:-10px;z-index:2;
-  color:var(--mint-ink);border:2px solid var(--mint-ink);border-radius:12px;
+  color:#3A2A08;border:2px solid #C9A45B;border-radius:12px;
   font-size:12.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;
-  padding:7px 10px;transform:rotate(5deg);background:rgba(255,255,255,.85);
-  backdrop-filter:blur(2px);
+  padding:7px 10px;transform:rotate(5deg);background:linear-gradient(135deg,#F7E3AD,#E3C377);
+  box-shadow:0 8px 18px -10px rgba(122,90,18,.55);
 }
 
 
@@ -172,8 +199,8 @@ h2{font-size:clamp(30px,4vw,42px);font-weight:800}
 .svc .s-cta{margin-top:4px}
 .svc .s-cta button{align-self:flex-start}
 .btn-ghost.sm{padding:10px 16px;font-size:14px}
-.promo-strip{display:flex;align-items:center;gap:16px;margin-top:20px;padding:16px 20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(90deg,var(--mint-soft),#fff)}
-.promo-strip .pi{width:42px;height:42px;border-radius:12px;background:#fff;color:var(--mint-ink);display:grid;place-items:center;flex:none}
+.promo-strip{display:flex;align-items:center;gap:16px;margin-top:20px;padding:16px 20px;border:1px solid rgba(216,178,94,.45);border-radius:18px;background:linear-gradient(90deg,var(--gold-soft),#fff)}
+.promo-strip .pi{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#F4D98F,#D8B25E);color:#3A2A08;display:grid;place-items:center;flex:none}
 .promo-strip .pi svg{width:22px;height:22px}
 .promo-strip b{display:block;font-size:15px;font-weight:800}
 .promo-strip span{font-size:13.5px;color:var(--muted)}
@@ -309,8 +336,8 @@ textarea.input{resize:vertical;min-height:66px}
 .sum-line span{color:var(--muted)}
 .sum-line b{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
 .sum-line .free{color:var(--ok);font-weight:800}
-.sum-line.disc{color:var(--ok)}
-.sum-line.disc span{color:var(--ok)}
+.sum-line.disc{color:var(--gold-ink)}
+.sum-line.disc span{color:var(--gold-ink)}
 .note-ok:empty,.note-warn:empty,.err:empty{display:none}
 .sum-empty{color:var(--muted);font-size:14px;margin:0}
 .sum-total{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:16px;padding-top:16px;border-top:1.5px solid var(--line)}
@@ -396,7 +423,7 @@ textarea.input{resize:vertical;min-height:66px}
 .zone-legend b{color:var(--ink);font-weight:700}
 
 /* ---------- подвал ---------- */
-.footer{background:var(--ink);color:#C6D8D5;padding:34px 0}
+.footer{background:var(--ink);color:#C6D8D5;padding:34px 0;border-top:3px solid var(--gold)}
 .footer-in{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13.5px}
 .footer b{color:#fff}
 .footer-links{display:flex;gap:20px;flex-wrap:wrap}
@@ -460,6 +487,8 @@ body.is-done #calc .section-head{display:none}
   .zone-map{min-height:210px}
   .promo-strip{flex-wrap:wrap}
   .promo-strip .btn{margin-left:0;width:100%}
+  .ny-promo{flex-wrap:wrap}
+  .ny-promo .np-count{margin-left:0;width:100%;text-align:left}
   .stamp{right:2px;top:-14px}
   .extras-head{flex-direction:column;align-items:flex-start;gap:3px}
   .extra-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:16px 18px}
@@ -529,32 +558,38 @@ body.is-done #calc .section-head{display:none}
     <div class="container hero-grid">
       <div>
         <span class="eyebrow">
-          <svg aria-hidden="true"><use href="#i-pin"/></svg>Санкт-Петербург · Москва и область
+          <svg aria-hidden="true"><use href="#i-spark"/></svg>Новогодняя уборка
         </span>
         <h1>Чистота,<br><span class="hl">которая <em>видна</em></span></h1>
         <p class="hero-lead">Поддерживающая и генеральная уборка, после ремонта, мытьё окон и химчистка мебели. Стоимость считаем сразу — по площади и виду уборки, без скрытых доплат.</p>
+        <div class="ny-promo">
+          <span class="np-badge" aria-hidden="true">−10%</span>
+          <div><b>Скидка 10% на первый заказ</b><small>Применим автоматически в расчёте · до&nbsp;31&nbsp;декабря</small></div>
+          <span class="np-count" id="nyCountdown">до Нового года</span>
+        </div>
         <div class="hero-actions">
-          <a class="btn btn-mint btn-lg" href="#calc">Рассчитать стоимость</a>
+          <a class="btn btn-mint btn-lg" href="#calc">Рассчитать со скидкой</a>
           <a class="btn btn-ghost btn-lg" href="https://t.me/StarCleanSPB_bot" target="_blank" rel="noopener">
             <svg class="ico" style="width:20px;height:20px" aria-hidden="true"><use href="#i-tg"/></svg>Написать в Telegram
           </a>
         </div>
         <ul class="hero-perks">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Цена сразу — по площади</li>
-          <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Запись на 2 недели вперёд</li>
-          <li><svg aria-hidden="true"><use href="#i-spark"/></svg>Скидка 10% на первую уборку</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Цена сразу</li>
+          <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Запись на 14 дней</li>
+          <li><svg aria-hidden="true"><use href="#i-spark"/></svg>−10% на первый заказ</li>
         </ul>
+        <p class="hero-geo"><svg aria-hidden="true"><use href="#i-pin"/></svg>Санкт-Петербург · Москва и область</p>
       </div>
       <div class="receipt-wrap" aria-hidden="true">
-        <div class="stamp">цена сразу</div>
+        <div class="stamp">−10%</div>
         <div class="receipt">
-          <div class="receipt-cap"><b>Star Clean</b><span>расчёт заказа</span></div>
+          <div class="receipt-cap"><b>Star Clean</b><span>новогодний расчёт</span></div>
           <div class="r-line"><span>Поддерживающая · 50 м²</span><b>6 000 ₽</b></div>
           <div class="r-line"><span>Мытьё окон · 2 створки</span><b>700 ₽</b></div>
           <div class="r-fold">• • •</div>
-          <div class="r-line"><span>Скидка 10% на первую уборку</span><b>−670 ₽</b></div>
+          <div class="r-line"><span>Скидка 10% на первый заказ</span><b>−670 ₽</b></div>
           <div class="r-total"><span>Итого</span><b>от 6 030 ₽</b></div>
-          <div class="r-note">Пример для наглядности. Вашу сумму соберёт калькулятор ниже — она обновится сразу, менеджер только подтвердит детали.</div>
+          <div class="r-note">Пример с учётом скидки. Вашу сумму соберёт калькулятор ниже — менеджер только подтвердит детали.</div>
         </div>
       </div>
     </div>
@@ -604,8 +639,8 @@ body.is-done #calc .section-head{display:none}
 
       <div class="promo-strip">
         <span class="pi" aria-hidden="true"><svg><use href="#i-spark"/></svg></span>
-        <div><b>Генеральная до 31 декабря</b><span>Мытьё одного окна снаружи — в подарок</span></div>
-        <button class="btn btn-soft sm" type="button" data-service="general">Собрать с подарком</button>
+        <div><b>Новогодний подарок</b><span>Генеральная уборка до 31 декабря — мытьё одного окна снаружи в подарок</span></div>
+        <button class="btn btn-gold sm" type="button" data-service="general">Собрать с подарком</button>
       </div>
 
       <div class="extras">
@@ -1063,7 +1098,7 @@ body.is-done #calc .section-head{display:none}
 
     var discount = 0, discLabel = "", promoMsg = null, promoErr = null;
     var candidates = [];
-    if (CFG.promoActive) candidates.push({ kind: "first", amount: Math.round(base * CFG.firstDiscount / 100), label: "Скидка " + CFG.firstDiscount + "% на первую уборку" });
+    if (CFG.promoActive) candidates.push({ kind: "first", amount: Math.round(base * CFG.firstDiscount / 100), label: "Скидка " + CFG.firstDiscount + "% на первый заказ" });
 
     var code = state.promo.trim().toUpperCase();
     var promoEval = null;
@@ -1691,6 +1726,35 @@ body.is-done #calc .section-head{display:none}
   window.addEventListener("scroll", function () {
     header.classList.toggle("scrolled", window.scrollY > 8);
   }, { passive: true });
+
+  // ---- Новый год: снег и счётчик
+  (function makeSnow() {
+    var hero = $(".hero");
+    if (!hero || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+    var layer = document.createElement("div");
+    layer.className = "snow";
+    layer.setAttribute("aria-hidden", "true");
+    for (var i = 0; i < 30; i++) {
+      var f = document.createElement("i");
+      var size = (2 + Math.random() * 4).toFixed(1);
+      f.style.left = (Math.random() * 100).toFixed(1) + "%";
+      f.style.width = size + "px";
+      f.style.height = size + "px";
+      f.style.opacity = (0.25 + Math.random() * 0.5).toFixed(2);
+      f.style.animationDuration = (9 + Math.random() * 10).toFixed(1) + "s";
+      f.style.animationDelay = (-Math.random() * 18).toFixed(1) + "s";
+      layer.appendChild(f);
+    }
+    hero.insertBefore(layer, hero.firstChild);
+  })();
+  (function newYearCountdown() {
+    var el = $("#nyCountdown");
+    if (!el) return;
+    var days = Math.ceil((new Date(2027, 0, 1) - new Date()) / 86400000);
+    el.textContent = days > 0
+      ? days + " " + plural(days, "день", "дня", "дней") + " до Нового года"
+      : "Скидка действует до 31 января";
+  })();
 
   // ---- init
   renderDates();
